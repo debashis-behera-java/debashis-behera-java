@@ -93,7 +93,7 @@
 
 📧 **Email:** beheradebashis799@gmail.com
 
-💼 **LinkedIn:** https://linkedin.com/in/your-profile
+💼 **LinkedIn:**https://www.linkedin.com/in/debashis-behera
 
 🌐 **Portfolio:** https://your-portfolio.vercel.app
 
